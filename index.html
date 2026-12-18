@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>☕ Coffee House</h2>
+    <p>Management System</p>
+
+    <nav>
+      <a onclick="showPage('Dashboard')">Dashboard</a>
+      <a onclick="showPage('Products')">Products</a>
+      <a onclick="showPage('Categories')">Categories</a>
+      <a onclick="showPage('Orders')">Orders</a>
+      <a onclick="showPage('Tables')">Tables</a>
+      <a onclick="showPage('Customers')">Customers</a>
+      <a onclick="showPage('Employees')">Employees</a>
+      <a onclick="showPage('Inventory')">Inventory</a>
+      <a onclick="showPage('Suppliers')">Suppliers</a>
+      <a onclick="showPage('Payments')">Payments</a>
+      <a onclick="showPage('Expenses')">Expenses</a>
+      <a onclick="showPage('Reports')">Reports</a>
+      <a onclick="showPage('Settings')">Settings</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <p>Welcome to Coffee House ☕</p>
+      </div>
+      <span id="today"></span>
+    </header>
+
+    <section id="content"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
